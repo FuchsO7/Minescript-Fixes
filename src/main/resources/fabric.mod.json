@@ -3,9 +3,9 @@
 	"id": "minescript-fixes",
 	"version": "${version}",
 	"name": "Minescript Fixes",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Fixes some issues in Minescript.",
 	"authors": [
-		"Me!"
+		"Fuchs07"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
@@ -13,7 +13,7 @@
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/minescript-fixes/icon.png",
-	"environment": "*",
+	"environment": "client",
 	"entrypoints": {
 		"client": [
 			"de.minescript_fixes.MinescriptFixes"
