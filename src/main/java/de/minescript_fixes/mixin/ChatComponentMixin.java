@@ -1,5 +1,6 @@
 package de.minescript_fixes.mixin;
 
+import de.minescript_fixes.MinescriptFixes;
 import net.minecraft.client.gui.components.ChatComponent;
 import net.minecraft.network.chat.Component;
 import net.minescript.common.Minescript;
@@ -16,8 +17,8 @@ public class ChatComponentMixin {
             cancellable = true
     )
     private void addServerSystemMessage(Component message, CallbackInfo ci) {
-        if (Minescript.onClientChatReceived(message)) {
-            ci.cancel();
-        }
+        if (MinescriptFixes.triggerChatListenerOnServerSystemMessages)
+            if (Minescript.onClientChatReceived(message))
+                ci.cancel();
     }
 }

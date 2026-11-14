@@ -11,6 +11,9 @@ public class MinescriptFixes implements ClientModInitializer {
 	public static final String MOD_ID = "minescript-fixes";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
+	public static boolean allowSpecialFloatingPointSerialization = false;
+	public static boolean triggerChatListenerOnServerSystemMessages = false;
+
 	@Override
 	public void onInitializeClient() {
 		LOGGER.debug("Initialized Minescript fixes!");
