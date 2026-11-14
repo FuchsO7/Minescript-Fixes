@@ -1,16 +1,17 @@
 {
-	"required": true,
-	"package": "de.minescript_fixes.mixin",
-	"compatibilityLevel": "JAVA_25",
-	"client": [
-		"ChatComponentMixin",
-		"JsonableMixin",
-		"ScriptValueMixin"
-	],
-	"injectors": {
-		"defaultRequire": 1
-	},
-	"overwrites": {
-		"requireAnnotations": true
-	}
+  "required": true,
+  "package": "de.minescript_fixes.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ChatComponentMixin",
+    "ConfigMixin",
+    "JsonableMixin",
+    "ScriptValueMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
 }

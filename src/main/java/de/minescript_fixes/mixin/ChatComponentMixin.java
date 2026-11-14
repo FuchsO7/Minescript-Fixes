@@ -16,7 +16,7 @@ public class ChatComponentMixin {
             method = "addServerSystemMessage(Lnet/minecraft/network/chat/Component;)V",
             cancellable = true
     )
-    private void addServerSystemMessage(Component message, CallbackInfo ci) {
+    private void minescriptFixes$addServerSystemMessage(Component message, CallbackInfo ci) {
         if (MinescriptFixes.triggerChatListenerOnServerSystemMessages)
             if (Minescript.onClientChatReceived(message))
                 ci.cancel();
