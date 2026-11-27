@@ -21,4 +21,4 @@ trigger_chat_listener_on_server_system_messages=true
 
 ## License
 
-This project is available under the CC0 license.
+This project is available under the MIT license.
